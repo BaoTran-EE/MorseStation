@@ -1,0 +1,30 @@
+
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x9 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30b0
+entry 0x403c88b8
+MORSE STATION
+BOARD ESP32 S3
+NETID dal846289
+WPM 8
+UNIT 150
+MSG CQ DE W3IOS COMPILER 88 K
+ENC .. ..-. / .--. -.. / .--- .---- -... .-.. .-. / .. .-.. ..- - -... . -.. --- / ...-- ...-- / ....
+TIME 36750
+TABLE 6C 48 40 8C 70 50 78 82 90 9A 80 20 64 58 88 30 84 7C 68 60 94 92 8E 98 74 96 BE A1 B8 AF BC A7 BF A0 A3 B0
+END
+TICK 1
+TICK 2
+TICK 3
+TICK 4
+TICK 5
+TICK 6
+TICK 7
+TICK 8
+TICK 9
+TICK 10
